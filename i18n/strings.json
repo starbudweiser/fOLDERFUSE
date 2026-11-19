@@ -478,5 +478,35 @@
   "Minimize",
   "Riduci a icona",
   "Minimizar"
+ ],
+ "Version {v} ({b})": [
+  "Version {v} ({b})",
+  "Versione {v} ({b})",
+  "Versión {v} ({b})"
+ ],
+ "Fusionne un dossier dans un autre comme le fait Windows : les fichiers de même nom sont remplacés.": [
+  "Merges one folder into another the way Windows does it: files with the same name are replaced.",
+  "Unisce una cartella in un'altra come fa Windows: i file con lo stesso nome vengono sostituiti.",
+  "Fusiona una carpeta con otra como lo hace Windows: los archivos con el mismo nombre se reemplazan."
+ ],
+ "Licence MIT. © 2026 Starbudweiser.": [
+  "MIT License. © 2026 Starbudweiser.",
+  "Licenza MIT. © 2026 Starbudweiser.",
+  "Licencia MIT. © 2026 Starbudweiser."
+ ],
+ "Fourni en l'état, sans garantie d'aucune sorte.": [
+  "Provided as is, without warranty of any kind.",
+  "Fornito così com'è, senza garanzie di alcun tipo.",
+  "Se proporciona tal cual, sin garantía de ningún tipo."
+ ],
+ "Thème sombre": [
+  "Dark theme",
+  "Tema scuro",
+  "Tema oscuro"
+ ],
+ "Thème clair": [
+  "Light theme",
+  "Tema chiaro",
+  "Tema claro"
  ]
 }

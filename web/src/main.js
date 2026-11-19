@@ -163,6 +163,7 @@ function buildLangSelect() {
 function applyTexts() {
   const code = getLang();
   document.documentElement.lang = code;
+  $("#toggle-theme").textContent = L(document.documentElement.dataset.theme === "light" ? "Thème sombre" : "Thème clair");
   $(".brandbar__meta").textContent = L("Les fichiers de même nom sont remplacés dans la destination.");
   els.src.querySelector(".picker__title").textContent = L("SOURCE");
   els.dest.querySelector(".picker__title").textContent = L("DESTINATION");
@@ -407,7 +408,7 @@ function toggleTheme() {
   const root = document.documentElement;
   const light = root.dataset.theme !== "light";
   root.dataset.theme = light ? "light" : "dark";
-  $("#toggle-theme").textContent = light ? "Thème sombre" : "Thème clair";
+  $("#toggle-theme").textContent = L(light ? "Thème sombre" : "Thème clair");
 }
 
 els.dest.addEventListener("click", () => choose("dest"));
